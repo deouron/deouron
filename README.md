@@ -1,74 +1,33 @@
+<h1 align="center">Dmitry Sidorov</h1>
 
-# Dmitry Sidorov     
+<p align="center"><strong>Data Scientist at Yandex · MSc Data Science at TU Wien</strong><br>
+Vienna, Austria</p>
 
-<p align='center'>
-   <a href="https://t.me/deouron">
-       <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white"/>
-   </a>
-<p align='center'>
-  <a href="https://www.linkedin.com/in/deouron/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-<p align='center'>
-   <a href='mailto:dasidorov03@gmail.com'>dasidorov03@gmail.com</a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/deouron/">LinkedIn</a> ·
+  <a href="https://t.me/deouron">Telegram</a> ·
+  <a href="mailto:dasidorov03@gmail.com">Email</a>
 </p>
 
-Experience
-=========
-## Yandex (2023 - present)
-### Data Scientist | Yandex Search & Fintech Teams (E-commerce & Payments)
+---
 
-#### Search (E-commerce)
+I work on applied machine learning and product experimentation at Yandex. My work spans merchant payments, incentives and search ranking, from modeling and measurement to the tools teams use to act on the results.
 
-• Developed and deployed ML models (BERT, LLM-assisted) to improve offer and merchant ranking in search.
+### Selected work
 
-• Increased product base coverage by 15 pp, improving search completeness.
+- **[Yandex Benefit](https://pay.yandex.ru/business/vygoda)** — A merchant dashboard feature that guides businesses through adopting Yandex Pay and Yandex Split with tailored tasks and progress tracking.
+- **Promotions in Yandex Search** — Payment-linked discounts displayed in search results for offers eligible for Yandex Pay or Yandex Split.
+- **E-commerce search** — Built ranking and offer-matching models and used proxy metrics to speed up A/B testing.
 
-• Accelerated A/B testing pipeline by 2× via proxy metrics and behavior-based KPIs.
+### Projects on GitHub
 
-• Enhanced price accuracy with validation pipelines and real-time checks.
+| Project | What it does |
+| --- | --- |
+| [Waymark](https://github.com/deouron/waymark) | Swift travel diary that groups photos into trips on-device. |
+| [Hybrid Recommender System](https://github.com/deouron/recsys-hybrid-g15) | TU Wien team project on energy-efficient hybrid recommendations in Python. |
+| [Painting Style Transfer](https://github.com/deouron/Painting_style_transferor) | Python Telegram bot that applies a painting's style to another image using a GAN. |
 
-• Built an offer-to-product clustering system with human-in-the-loop validation.
+### Education
 
-#### Fintech
-
-• Launched cross-domain discount campaigns for Yandex Pay card users in Yandex search.
-
-• Built end-to-end merchant dashboard tooling with backend logic, task storage, and automated daily updates.
-
-• Launched credit issuance to partner merchants using Yandex payment services, fully digitizing the user funnel and increasing end-to-end conversion.
-
-• Conducted analytics on promo campaigns, aligning incentives with user behavior and merchant performance.
-
-• Developed an analytics tool to measure total merchant turnover across all payment methods and track the share processed via Yandex Pay, enabling identification of high-potential partners and market segments.
-
-Education
-=========
-### HSE University (Moscow, Russia)
-#### BSc in Applied Mathematics and Computer Science (2021 - 2025)
-
-GPA: 9.1/10.0
-
-Percentile: 2.66% (8/263 place in the program)
-
-### TU Wien (Vienna, Austria)
-#### MSc in Data Science (2026 - 2027)
-
-
-Achievements
-======
-
-- top-50 of 4500+ participants in the advanced Algorithm 3.0 (2023) training division from Yandex [certificate](https://disk.yandex.ru/i/tCyAp5-FXgFlaQ)
-
-- Leetcode 450+ solved problems https://leetcode.com/Deouron/
-
-- prize-winner of the MIPT Mathematics Olympiad 2021 (top − 250 of 5000+ participants)
-
-- Languages: Russian – native, English – C1, German – B1
-
-- Russian national exam (2021): Mathematics – 99/100, Physics – 99/100, Russian language – 98/100, Informatics – 98/100
-
-- Graduate of Lyceum Second School 2021 (top – 3 schools in Moscow)
-
-
+- **TU Wien** · MSc in Data Science
+- **HSE University** · BSc in Applied Mathematics and Computer Science, 2021–2025
