@@ -8,32 +8,52 @@
 Experience
 ----------
 
-### Yandex
-**Data Scientist** · 2023–Present
+### Yandex — Fintech
 
-Data scientist with 3+ years of industry experience across search, e-commerce and fintech.
+**Data Scientist** · Feb 2025–Present
 
-- Developed ranking and offer-matching models for e-commerce search. Expanded catalogue coverage by **15 percentage points** and sped up A/B testing **2×** using proxy metrics.
-- Designed merchant task assignment, built the data layer for merchant and task records, and owned the production pipeline for daily updates and rewards.
-- Helped launch payment-linked discounts in Yandex Search and evaluated the performance of those campaigns.
-- Worked on digital credit issuance for merchants and built analytics to track merchant turnover and adoption of Yandex Pay.
+- Built a personalised task and rewards platform serving **100,000 merchants**. Tailored tasks increased payment turnover by **30%** versus the A/B test control group
+- Owned backend development for task assignment, merchant and task databases, daily status updates, progress tracking and automated rewards
+- Launched discounts in Yandex Search tied to Yandex Pay card purchases, achieving a **9:1 campaign return-to-spend ratio**
+- Designed and evaluated merchant promotions. Selected target merchants, optimised discount amounts and timing, and measured incremental GMV
+- Built an online loan application funnel for merchants and analysed conversion and drop-off at each stage
+- Built a tool to estimate total merchant payment turnover across providers. The data helped measure Yandex Pay’s share and prioritise merchants by market potential
+
+### Yandex — Search & E-commerce
+
+**Data Scientist** · Sep 2023–Feb 2025
+
+- Developed and deployed BERT-based ranking models and LLM-assisted pipelines to improve the relevance of products and merchants in search results
+- Built product-matching pipelines that grouped offers from different sellers into unified product cards, with human review for quality control
+- Increased product catalogue coverage by **15 percentage points** through offer validation and real-time data quality checks
+- Cut A/B test evaluation time by **50%** by introducing proxy metrics and user-behaviour KPIs
+
+**Data Science Intern** · Jun–Sep 2023
+
+- Analysed search impressions, clicks and conversions by segment. Automated bug-resolution tracking and monitoring dashboards
 
 Education
 ---------
 
-### TU Wien
-**MSc in Data Science** · 2026–2028 (expected)
+### TU Wien · Vienna University of Technology
 
-### HSE University
-**BSc in Applied Mathematics and Computer Science** · 2021–2025  
-Machine Learning specialisation · GPA **9.04/10** · **Top 3.24%** of the programme
+**MSc in Data Science** · 2026–Present
+
+- Selected coursework includes Machine Learning, Statistical Simulation and Visual Data Science
+- Academic work includes classification experiments, statistical resampling and interactive data visualisation
+
+### HSE University · Higher School of Economics
+
+**BSc in Applied Mathematics and Computer Science** · 2021–2025
+
+- Specialised in Machine Learning
+- GPA **9.04/10** · **Top 3.24%** of the cohort
 
 Achievements
 ------------
 
-- **Yandex Algorithms 3.0** · Top 50 out of 4,500+ participants in the advanced track, 2023. [Certificate](https://disk.yandex.ru/i/tCyAp5-FXgFlaQ)
-- **MIPT Mathematics Olympiad** · Prize winner, top 250 out of 5,000+ participants, 2021.
-- **Deep Learning School, MIPT** · Certificate, June 2023.
-- **[LeetCode](https://leetcode.com/Deouron/)** · 450+ problems solved.
-- **Lyceum Second School** · Graduated in 2021. Russian national exam scores of 99/100 in mathematics and physics and 98/100 in Russian and computer science.
-- **Languages** · Russian (native), English (C1), German (B1).
+- **Yandex Algorithms 3.0** · Placed in the top 50 out of 4,500+ participants in the advanced track · [Certificate](https://disk.yandex.ru/i/tCyAp5-FXgFlaQ)
+- **MIPT Mathematics Olympiad** · Prize winner
+- **Deep Learning School, MIPT** · Completed the advanced course in 2023, covering CNNs, segmentation and GANs. Ranked **144th out of 3,358** participants in a computer vision competition
+- **[LeetCode](https://leetcode.com/Deouron/)** · Solved 500+ problems
+- **Languages** · Russian (native), English (C1), German (B1)
